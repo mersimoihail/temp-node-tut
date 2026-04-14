@@ -1,0 +1,1 @@
+this is the initial text found in the filehere is the result from the two file :hello this is my first text,hello this is my second filehere is the result from the two file :hello this is my first text,hello this is my second file
